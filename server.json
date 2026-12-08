@@ -8,12 +8,12 @@
     "url": "https://github.com/paigy-ai/mcp",
     "source": "github"
   },
-  "version": "0.40.48",
+  "version": "0.40.49",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@paigy/mcp",
-      "version": "0.40.48",
+      "version": "0.40.49",
       "transport": {
         "type": "stdio"
       }
